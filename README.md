@@ -1,21 +1,24 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=250&section=header&text=MYNTRA%20SALES%20%26%20PRODUCT%20ANALYSIS&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Interactive%20Power%20BI%20Report&descSize=22&descAlignY=60" alt="Myntra Sales and Product Analysis"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=250&section=header&text=MYNTRA%20SALES%20%26%20PRODUCT%20ANALYSIS&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Interactive%20Power%20BI%20Report&descSize=22&descAlignY=60" alt="Myntra Sales and Product Analysis"/>
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-7F017E?style=for-the-badge)
-![Power Query](https://img.shields.io/badge/Power%20Query-FF905A?style=for-the-badge)
-![Data Visualization](https://img.shields.io/badge/Data%20Visualization-FF3F6C?style=for-the-badge)
+![DAX](https://img.shields.io/badge/DAX-5A01CE?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power%20Query-E6007E?style=for-the-badge)
+![Data Visualization](https://img.shields.io/badge/Data%20Visualization-FE8D01?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=E6007E&center=true&vCenter=true&width=700&height=40&lines=Explore%20your%20Sales%20%26%20Product%20Insights;Shop%20%E2%80%A2%20Discover%20%E2%80%A2%20Grow;Data%20as%20of%2009-Dec-2026" alt="Tagline"/>
+
+<img src="assets/home_page.png" alt="Myntra Analytics Dashboard Home Page" width="90%"/>
 
 <br/>
 
 </div>
 
 ---
-## Video Link
-[Watch_Video_Here](YOUR_VIDEO_LINK)
-
 ## 📑 Table of Contents
 
 1. 📖 [Overview](#overview)
@@ -51,10 +54,10 @@
 
 <a id="overview"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=Overview&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Overview"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Overview&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Overview"/>
 </div>
 
-An interactive **Sales and Product Analysis Dashboard built in Microsoft Power BI** on a **Myntra-style fashion e-commerce dataset** of **1,80,000 orders** (Jan 2023 to May 2025), designed with a bold **dark purple and pink neon theme**.
+An interactive **Sales and Product Analysis Dashboard built in Microsoft Power BI** on a **Myntra-style fashion e-commerce dataset** of **1,80,000 orders** (Jan 2023 to May 2025), designed with a bold **violet, magenta and orange Myntra-style neon theme**.
 
 ### 🎯 Objective
 
@@ -74,24 +77,28 @@ Give a business user a **single, clean view** of orders, revenue, brands, catego
 
 <a id="project-highlights"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=Project%20Highlights&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Project Highlights"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Project%20Highlights&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Project Highlights"/>
 </div>
 
 | ✨ Highlight | Details |
 | --- | --- |
-| 🎨 **Custom theme** | Dark purple neon background with magenta and pink visuals, so the report looks different from default Power BI |
-| 📊 **2 KPI cards** | Total Orders and Revenue (in ₹ Cr) visible at the very first glance |
-| 🎛️ **3 slicers** | Filter the Sales page by Brand, Category and City Tier |
-| 🔗 **Cross-filtering** | Click any bar or donut slice and the other visuals respond |
-| 🛍️ **Product-level page** | A separate page with a product table, order status, inventory and brand revenue |
-| 🧭 **Easy navigation** | Home page with clickable buttons and a side button to move between pages |
-| 🧮 **Clean data model** | SKU-based relationships across 6 business tables |
+| 🎨 **Custom theme** | A **violet → magenta → orange gradient** header, dark navy background, glass-style KPI cards with glowing borders, 3D shopping-cart and shopping-bag illustrations on glowing platforms, and a skyline strip at the bottom. Each KPI card has its own accent: pink for revenue, orange for orders and violet for products.
+
+| Swatch | Color | Used for | Hex (approx.) |
+| :---: | --- | --- | --- |
+| ![](https://img.shields.io/badge/%20%20%20%20%20-0D022E?style=flat-square) | Midnight Navy | Page background | `#0D022E` |
+| ![](https://img.shields.io/badge/%20%20%20%20%20-1E024C?style=flat-square) | Deep Indigo | Background glow | `#1E024C` |
+| ![](https://img.shields.io/badge/%20%20%20%20%20-5A01CE?style=flat-square) | Electric Violet | Header start, Products card | `#5A01CE` |
+| ![](https://img.shields.io/badge/%20%20%20%20%20-E6007E?style=flat-square) | Myntra Magenta | Header middle, Revenue card, buttons | `#E6007E` |
+| ![](https://img.shields.io/badge/%20%20%20%20%20-FE0FBB?style=flat-square) | Neon Pink | "Myntra" title and KPI values | `#FE0FBB` |
+| ![](https://img.shields.io/badge/%20%20%20%20%20-FE8D01?style=flat-square) | Sunset Orange | Header end, Orders card, Product Analysis card | `#FE8D01` |
+| ![](https://img.shields.io/badge/%20%20%20%20%20-23E12D?style=flat-square) | Growth Green | Positive growth label | `#23E12D` |
 
 ---
 
 <a id="problem-statement"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=Problem%20Statement&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Problem Statement"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Problem%20Statement&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Problem Statement"/>
 </div>
 
 A fashion e-commerce business collects lakhs of order rows, but rows alone do not tell a story. Managers need quick answers:
@@ -108,7 +115,7 @@ This dashboard turns raw order and catalog data into **one interactive report** 
 
 <a id="key-metrics"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=Key%20Metrics&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Key Metrics"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Key%20Metrics&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Key Metrics"/>
 </div>
 
 <table align="center">
@@ -124,14 +131,14 @@ This dashboard turns raw order and catalog data into **one interactive report** 
 | --- | --- |
 | **Total Orders** | Count of unique order IDs in the current filter (KPI card on Sales Overview) |
 | **Total Revenue** | Sum of Net Revenue, shown in ₹ Crore (KPI card on Sales Overview) |
-| **Total Products** | Count of unique SKUs in the catalog (used in the category donut on Product Analysis) |
+| **Total Products** | Count of unique SKUs in the catalog, 2,500 in total (shown as **3K** on the Home page) |
 | **Avg Web Rating** | Mean website rating of all products (from the web catalog table) |
 
 ---
 
 <a id="key-insights"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=Key%20Insights&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Key Insights"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Key%20Insights&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Key Insights"/>
 </div>
 
 - 🏆 **Nike** leads in revenue (**₹13.11 Cr**), followed by **Puma** (12.36), **HRX** (12.31), **US Polo** (12.26) and **H&M** (11.95). The top 5 are very close.
@@ -146,7 +153,7 @@ This dashboard turns raw order and catalog data into **one interactive report** 
 
 <a id="business-recommendations"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=Business%20Recommendations&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Business Recommendations"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Business%20Recommendations&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Business Recommendations"/>
 </div>
 
 > 💡 These are suggestions based on the numbers in this dashboard. Always confirm with more analysis before acting.
@@ -163,8 +170,18 @@ This dashboard turns raw order and catalog data into **one interactive report** 
 
 <a id="dashboard-layout"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=Dashboard%20Layout&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Dashboard Layout"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Dashboard%20Layout&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Dashboard Layout"/>
 </div>
+
+**Home Page**
+
+| Area | Element | What it shows |
+| --- | --- | --- |
+| 🔝 **Header strip** | Myntra logo, title, date tag | *SALES & PRODUCT ANALYTICS* and *Data as of 09-Dec-2026* |
+| ⏺️ **Top right** | 3 KPI cards | Total Revenue, Total Orders, Total Products |
+| ⬅️ **Bottom left** | Sales Overview card | Open Report button for the Sales page |
+| ➡️ **Bottom right** | Product Analysis card | Open Report button for the Product page |
+| 🔻 **Footer** | Tagline | Shop • Discover • Grow |
 
 **Sales Overview page**
 
@@ -191,7 +208,7 @@ This dashboard turns raw order and catalog data into **one interactive report** 
 
 <a id="visual-by-visual-explanation"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=Visual%20by%20Visual%20Explanation&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Visual by Visual Explanation"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Visual%20by%20Visual%20Explanation&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Visual by Visual Explanation"/>
 </div>
 
 ### 1️⃣ KPI Cards (Top Row)
@@ -219,14 +236,14 @@ Click a bar in one chart and watch the other visuals update. Click the same bar 
 
 <a id="dashboard-pages"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=Dashboard%20Pages&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Dashboard Pages"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Dashboard%20Pages&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Dashboard Pages"/>
 </div>
 
 The report contains **3 pages**:
 
 ### 🏠 1. Home Page
 
-Landing page of the report with a branded background and two navigation buttons.
+Landing page titled **"Welcome to Myntra Analytics Dashboard!"** with the tagline *Explore your Sales & Product Insights*. It shows 3 KPI cards (**Total Revenue ₹118.90 Cr**, **Total Orders 180K**, **Total Products 3K**), a *Data as of 09-Dec-2026* tag, and two big **Open Report** cards that take you to the other pages. The footer carries the line *Shop • Discover • Grow*.
 
 <img src="assets/home_page.png" alt="Home Page" width="85%"/>
 
@@ -246,7 +263,7 @@ Category donut, inventory by size, revenue charts, order status donut and a prod
 
 <a id="page-by-page-walkthrough"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=Page%20by%20Page%20Walkthrough&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Page by Page Walkthrough"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Page%20by%20Page%20Walkthrough&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Page by Page Walkthrough"/>
 </div>
 
 <details>
@@ -254,7 +271,12 @@ Category donut, inventory by size, revenue charts, order status donut and a prod
 
 <br/>
 
-The landing page of the report. It has the Myntra Sales and Product Analytics background and two buttons that take you to **Sales Overview** and **Product Analysis**. Think of it as the cover page of a book.
+The landing page of the report. It greets the viewer with **Welcome to Myntra Analytics Dashboard!**, shows the three headline KPIs, and has two cards:
+
+- **SALES OVERVIEW**: Total Revenue and Total Orders, Orders by Category, Brand and City Tier, with filters for Brand, Category and City Tier
+- **PRODUCT ANALYSIS**: Total Products and Inventory by Size, Revenue by Brand and City Tier, Product-wise table and Order Status
+
+Click **Open Report →** on a card to jump to that page. Think of it as the cover page of a book.
 
 </details>
 
@@ -280,7 +302,7 @@ A deeper look at products and orders: Total Products by Category, Inventory by S
 
 <a id="screenshots"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=Screenshots&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Screenshots"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Screenshots&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Screenshots"/>
 </div>
 
 > 📸 Save your dashboard screenshots in the `assets` folder with these names.
@@ -293,13 +315,14 @@ A deeper look at products and orders: Total Products by Category, Inventory by S
 
 <a id="dataset"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=Dataset&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Dataset"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Dataset&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Dataset"/>
 </div>
 
 | Detail | Info |
 | --- | --- |
 | **Source** | Practice Myntra-style e-commerce data (CSV files) |
 | **Period** | January 2023 to May 2025 |
+| **Data as of** | 09-Dec-2026 (as shown on the Home page) |
 | **Size** | 1,80,000 orders, 2,500 SKUs, 10 brands, 13 categories, 8 cities |
 | **Fields used** | Order ID, SKU, Brand, Category, Gender, Order Date, City, City Tier, Order Status, Return Flag, Quantity, Selling Price, Discount, Net Revenue, Payment Mode, Base Price, Season, Size stock, Web Rating, Review Count |
 
@@ -319,7 +342,7 @@ A deeper look at products and orders: Total Products by Category, Inventory by S
 
 <a id="data-dictionary"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=Data%20Dictionary&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Data Dictionary"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Data%20Dictionary&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Data Dictionary"/>
 </div>
 
 | Field | Meaning |
@@ -349,7 +372,7 @@ A deeper look at products and orders: Total Products by Category, Inventory by S
 
 <a id="data-cleaning-checklist"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=Data%20Cleaning%20Checklist&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Data Cleaning Checklist"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Data%20Cleaning%20Checklist&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Data Cleaning Checklist"/>
 </div>
 
 - [x] Check that **column names** are clear and consistent
@@ -365,7 +388,7 @@ A deeper look at products and orders: Total Products by Category, Inventory by S
 
 <a id="project-workflow"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=Project%20Workflow&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Project Workflow"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Project%20Workflow&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Project Workflow"/>
 </div>
 
 ```
@@ -376,14 +399,14 @@ A deeper look at products and orders: Total Products by Category, Inventory by S
 2. **Clean** them in Power Query (headers, data types, dates, unpivot)
 3. **Model** the tables with SKU relationships
 4. **Create measures** with DAX for orders, revenue and products
-5. **Design** the pages with the dark purple and pink neon theme
+5. **Design** the pages with the violet, magenta and orange Myntra-style neon theme
 6. **Add slicers**, buttons and cross-filtering for interaction
 
 ---
 
 <a id="dax-measures"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=DAX%20Measures&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="DAX Measures"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=DAX%20Measures&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="DAX Measures"/>
 </div>
 
 > 🧮 These are the measures used in this report.
@@ -455,7 +478,7 @@ RETURN
 
 <a id="step-by-step-build-guide"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=Step%20by%20Step%20Build%20Guide&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Step by Step Build Guide"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Step%20by%20Step%20Build%20Guide&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Step by Step Build Guide"/>
 </div>
 
 **Step 1: Get data**
@@ -492,7 +515,7 @@ Click every slicer and chart to confirm that all visuals filter correctly.
 
 <a id="interactivity"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=Interactivity&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Interactivity"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Interactivity&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Interactivity"/>
 </div>
 
 - ✅ **Slicers** for Brand, Category and City Tier to filter the Sales page
@@ -504,10 +527,10 @@ Click every slicer and chart to confirm that all visuals filter correctly.
 
 <a id="design-and-theme"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=Design%20and%20Theme&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Design and Theme"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Design%20and%20Theme&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Design and Theme"/>
 </div>
 
-Dark purple neon background with magenta glow, custom branded images, a pink and orange label on the Home page, translucent KPI cards and pink-toned charts. Growth labels use green and purple text.
+, custom branded images, a pink and orange label on the Home page, translucent KPI cards and pink-toned charts. Growth labels use green and purple text.
 
 | Swatch | Color | Used for | Hex (approx.) |
 | :---: | --- | --- | --- |
@@ -522,7 +545,7 @@ Dark purple neon background with magenta glow, custom branded images, a pink and
 
 <a id="how-to-open-this-project"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=How%20to%20Open%20This%20Project&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="How to Open This Project"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=How%20to%20Open%20This%20Project&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="How to Open This Project"/>
 </div>
 
 1. **Download** or clone this repository
@@ -546,7 +569,7 @@ Dark purple neon background with magenta glow, custom branded images, a pink and
 
 <a id="tools-and-skills"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=Tools%20and%20Skills&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Tools and Skills"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Tools%20and%20Skills&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Tools and Skills"/>
 </div>
 
 - **Microsoft Power BI Desktop**
@@ -560,7 +583,7 @@ Dark purple neon background with magenta glow, custom branded images, a pink and
 
 <a id="what-i-learned"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=What%20I%20Learned&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="What I Learned"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=What%20I%20Learned&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="What I Learned"/>
 </div>
 
 - 🧹 Cleaning messy data in **Power Query**, including mixed date formats and unpivoting
@@ -574,7 +597,7 @@ Dark purple neon background with magenta glow, custom branded images, a pink and
 
 <a id="future-improvements"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=Future%20Improvements&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Future Improvements"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Future%20Improvements&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Future Improvements"/>
 </div>
 
 - [ ] Add **Delivered Revenue** and **Return Rate %** KPIs
@@ -589,7 +612,7 @@ Dark purple neon background with magenta glow, custom branded images, a pink and
 
 <a id="limitations"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=Limitations&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Limitations"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Limitations&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Limitations"/>
 </div>
 
 - ⚠️ **Total Revenue** adds the Net Revenue of **all** orders, including Cancelled and Returned ones, so it shows booked revenue and not delivered revenue
@@ -602,7 +625,7 @@ Dark purple neon background with magenta glow, custom branded images, a pink and
 
 <a id="faq"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=FAQ&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="FAQ"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=FAQ&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="FAQ"/>
 </div>
 
 <details>
@@ -654,7 +677,7 @@ Yes, you can learn from the layout and ideas. Please give credit by linking back
 
 <a id="contributing-and-feedback"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=Contributing%20and%20Feedback&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Contributing and Feedback"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Contributing%20and%20Feedback&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Contributing and Feedback"/>
 </div>
 
 Suggestions are welcome! 🙌
@@ -670,7 +693,7 @@ You can also open an **Issue** if you find a mistake or have an idea.
 
 <a id="acknowledgements"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=Acknowledgements&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Acknowledgements"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Acknowledgements&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Acknowledgements"/>
 </div>
 
 - 🛍️ **Myntra-style e-commerce** practice dataset used for learning data analysis
@@ -681,7 +704,7 @@ You can also open an **Issue** if you find a mistake or have an idea.
 
 <a id="author"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A012D,55:7F017E,100:FF3F6C&height=110&section=header&text=Author&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Author"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Author&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Author"/>
 </div>
 
 <p align="center"><b>YOUR NAME</b></p>
@@ -693,9 +716,9 @@ You can also open an **Issue** if you find a mistake or have an idea.
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=1000&color=FF3F6C&center=true&vCenter=true&width=600&height=40&lines=Let%27s+connect+and+talk+data+%F0%9F%93%8A;If+you+like+this+project%2C+give+it+a+star+%E2%AD%90;Thanks+for+visiting+%F0%9F%99%8F" alt="Live line"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=1000&color=E6007E&center=true&vCenter=true&width=600&height=40&lines=Let%27s+connect+and+talk+data+%F0%9F%93%8A;If+you+like+this+project%2C+give+it+a+star+%E2%AD%90;Thanks+for+visiting+%F0%9F%99%8F" alt="Live line"/>
 </p>
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF3F6C,55:7F017E,100:0A012D&height=120&section=footer" alt="footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FE8D01,50:E6007E,100:5A01CE&height=120&section=footer" alt="footer" width="100%"/>
 </p>
