@@ -1,4 +1,4 @@
-<div align="center">
+
 <h1>🛍️ MYNTRA SALES &amp; PRODUCT ANALYSIS</h1>
 <h3>Interactive Power BI Report</h3>
 
