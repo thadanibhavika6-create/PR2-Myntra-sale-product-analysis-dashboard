@@ -1,3 +1,5 @@
+<div align="center">
+
 
 <h1>🛍️ MYNTRA SALES &amp; PRODUCT ANALYSIS</h1>
 <h3>Interactive Power BI Report</h3>
@@ -14,7 +16,6 @@
 
 <br/>
 
-</div>
 
 ---
 ## 📑 Table of Contents
@@ -768,3 +769,5 @@ If this project helped you, please **⭐ star** the repo, **🍴 fork** it, or *
 <p align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FE8D01,50:E6007E,100:5A01CE&height=120&section=footer" alt="footer" width="100%"/>
 </p>
+
+</div>
