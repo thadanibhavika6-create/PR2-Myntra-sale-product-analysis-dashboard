@@ -1,4 +1,4 @@
-<div align="center">
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/3544af40-953b-4f2c-97d2-a7ee774f7086" /><div align="center">
 
 <h1>🛍️ MYNTRA SALES &amp; PRODUCT ANALYSIS</h1>
 <h3>Interactive Power BI Report</h3>
@@ -244,19 +244,21 @@ The report contains **3 pages**:
 
 Landing page titled **"Welcome to Myntra Analytics Dashboard!"** with the tagline *Explore your Sales & Product Insights*. It shows 3 KPI cards (**Total Revenue ₹118.90 Cr**, **Total Orders 180K**, **Total Products 3K**), a *Data as of 09-Dec-2026* tag, and two big **Open Report** cards that take you to the other pages. The footer carries the line *Shop • Discover • Grow*.
 
-<img src="assets/home_page.png" alt="Home Page" width="85%"/>
+<img width="593" height="331" alt="image" src="https://github.com/user-attachments/assets/085e62ea-509b-44cc-a942-c22122823d9f" />
+
 
 ### 📈 2. Sales Overview
 
 KPI cards, Brand, Category and City Tier slicers, two area charts, one donut and two brand charts.
 
-<img src="assets/sales_overview.png" alt="Sales Overview" width="85%"/>
+<img width="592" height="332" alt="image" src="https://github.com/user-attachments/assets/cbf54c7e-3a55-410d-a79c-f5d6cb3bca6e" />
+
 
 ### 🛍️ 3. Product Analysis
 
 Category donut, inventory by size, revenue charts, order status donut and a product table.
 
-<img src="assets/product_analysis.png" alt="Product Analysis" width="85%"/>
+<img width="594" height="333" alt="image" src="https://github.com/user-attachments/assets/e42b3167-550b-4658-9f11-3f03b9d97ad8" />
 
 ---
 
