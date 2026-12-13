@@ -23,7 +23,10 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18,20&height=3" width="100%"/>
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=FF3F6C&center=true&vCenter=true&width=700&height=35&lines=%E2%9C%A6%20Myntra%20Sales%20%26%20Product%20Analytics%20%E2%9C%A6;Data%20%E2%86%92%20Insights%20%E2%86%92%20Action" alt="section footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=70&section=footer" width="100%"/>
+</div>
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF3F6C&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%93%91%20Table%20of%20Contents;Jump%20to%20any%20section" alt="Table of Contents"/></p>
 
@@ -44,7 +47,10 @@
 
 > 💡 *Tip: the animated headings below are rendered live on GitHub. If a heading looks blank for a second, it is simply loading.*
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18,20&height=3" width="100%"/>
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=FF905A&center=true&vCenter=true&width=700&height=35&lines=%E2%9C%A6%20Myntra%20Sales%20%26%20Product%20Analytics%20%E2%9C%A6;Data%20%E2%86%92%20Insights%20%E2%86%92%20Action" alt="section footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=70&section=footer" width="100%"/>
+</div>
 
 ## 📌 Project Overview
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF3F6C&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%93%8C%20Project%20Overview;What%20is%20this%20project%20about%3F" alt="Project Overview"/></p>
@@ -64,7 +70,10 @@ The dashboard turns raw CSV files into a clean, interactive story that answers q
 
 > 💬 *"Data is only useful when it tells a story. This dashboard is that story for Myntra's sales and products."*
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18,20&height=3" width="100%"/>
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=FF3F6C&center=true&vCenter=true&width=700&height=35&lines=%E2%9C%A6%20Myntra%20Sales%20%26%20Product%20Analytics%20%E2%9C%A6;Data%20%E2%86%92%20Insights%20%E2%86%92%20Action" alt="section footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=70&section=footer" width="100%"/>
+</div>
 
 ## 🎯 Business Problem & Objectives
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF905A&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%8E%AF%20Business%20Problem%20%26%20Objectives;Why%20this%20analysis%20matters" alt="Business Problem & Objectives"/></p>
@@ -84,7 +93,10 @@ Fashion e-commerce teams deal with huge order volumes, high return and cancellat
 | 6 | Review **product & inventory** performance | Product-level table and size-wise inventory charts |
 | 7 | Provide **easy navigation** for business users | Home page with page-navigation buttons |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18,20&height=3" width="100%"/>
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=FF905A&center=true&vCenter=true&width=700&height=35&lines=%E2%9C%A6%20Myntra%20Sales%20%26%20Product%20Analytics%20%E2%9C%A6;Data%20%E2%86%92%20Insights%20%E2%86%92%20Action" alt="section footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=70&section=footer" width="100%"/>
+</div>
 
 ## 🗂️ Dataset Description
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF3F6C&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%97%82%EF%B8%8F%20Dataset%20Description;7%20source%20CSV%20files%2C%2013%20tables%20in%20the%20model" alt="Dataset Description"/></p>
@@ -117,7 +129,10 @@ The data is loaded from **CSV files** using Power Query. The model contains the 
 | `Payment_Mode` | UPI, Credit Card, Debit Card, Wallet, COD |
 | `ORDER DATE CORRECTED` | Cleaned date column created in Power Query |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18,20&height=3" width="100%"/>
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=FF3F6C&center=true&vCenter=true&width=700&height=35&lines=%E2%9C%A6%20Myntra%20Sales%20%26%20Product%20Analytics%20%E2%9C%A6;Data%20%E2%86%92%20Insights%20%E2%86%92%20Action" alt="section footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=70&section=footer" width="100%"/>
+</div>
 
 ## 🧬 Data Model
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF905A&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%A7%AC%20Data%20Model;How%20the%20tables%20are%20connected" alt="Data Model"/></p>
@@ -170,7 +185,10 @@ erDiagram
 | `myntra_orders_master` | `myntra_winter_orders` | SKU | Many ↔ Many | Both |
 | `myntra_festive_orders` | `myntra_orders_master` | SKU | Many ↔ Many | Both |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18,20&height=3" width="100%"/>
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=FF905A&center=true&vCenter=true&width=700&height=35&lines=%E2%9C%A6%20Myntra%20Sales%20%26%20Product%20Analytics%20%E2%9C%A6;Data%20%E2%86%92%20Insights%20%E2%86%92%20Action" alt="section footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=70&section=footer" width="100%"/>
+</div>
 
 ## 🧹 Data Cleaning (Power Query)
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF3F6C&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%A7%B9%20Data%20Cleaning%20%28Power%20Query%29;From%20messy%20CSV%20to%20analysis-ready%20tables" alt="Data Cleaning (Power Query)"/></p>
@@ -225,7 +243,10 @@ in
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18,20&height=3" width="100%"/>
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=FF3F6C&center=true&vCenter=true&width=700&height=35&lines=%E2%9C%A6%20Myntra%20Sales%20%26%20Product%20Analytics%20%E2%9C%A6;Data%20%E2%86%92%20Insights%20%E2%86%92%20Action" alt="section footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=70&section=footer" width="100%"/>
+</div>
 
 ## 🧮 DAX Measures
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF905A&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%A7%AE%20DAX%20Measures;The%20calculations%20behind%20the%20KPIs" alt="DAX Measures"/></p>
@@ -302,7 +323,10 @@ RETURN
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18,20&height=3" width="100%"/>
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=FF905A&center=true&vCenter=true&width=700&height=35&lines=%E2%9C%A6%20Myntra%20Sales%20%26%20Product%20Analytics%20%E2%9C%A6;Data%20%E2%86%92%20Insights%20%E2%86%92%20Action" alt="section footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=70&section=footer" width="100%"/>
+</div>
 
 ## 🖥️ Dashboard Walkthrough
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF3F6C&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%96%A5%EF%B8%8F%20Dashboard%20Walkthrough;3%20pages%2C%20one%20complete%20story" alt="Dashboard Walkthrough"/></p>
@@ -364,7 +388,10 @@ A deep dive into products, order health and inventory.
 | Total Products by Category | Donut Chart | SKU distribution across categories |
 | Product Performance Table | Table | Product, Brand, Category, Orders and Revenue |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18,20&height=3" width="100%"/>
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=FF3F6C&center=true&vCenter=true&width=700&height=35&lines=%E2%9C%A6%20Myntra%20Sales%20%26%20Product%20Analytics%20%E2%9C%A6;Data%20%E2%86%92%20Insights%20%E2%86%92%20Action" alt="section footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=70&section=footer" width="100%"/>
+</div>
 
 ## 🎛️ Interactivity & Features
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF905A&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%8E%9B%EF%B8%8F%20Interactivity%20%26%20Features;Built%20to%20be%20explored%2C%20not%20just%20viewed" alt="Interactivity & Features"/></p>
@@ -378,7 +405,10 @@ A deep dive into products, order health and inventory.
 - 🖼️ **Fit-to-Page layout**: 1920×1080 canvas that scales to any screen
 - 🧮 **Clean data model**: SKU-based relationships and dedicated measures
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18,20&height=3" width="100%"/>
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=FF905A&center=true&vCenter=true&width=700&height=35&lines=%E2%9C%A6%20Myntra%20Sales%20%26%20Product%20Analytics%20%E2%9C%A6;Data%20%E2%86%92%20Insights%20%E2%86%92%20Action" alt="section footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=70&section=footer" width="100%"/>
+</div>
 
 ## 📈 Key Insights
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF3F6C&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%93%88%20Key%20Insights;What%20the%20data%20is%20telling%20us" alt="Key Insights"/></p>
@@ -442,7 +472,10 @@ A deep dive into products, order health and inventory.
 6. 💳 Payment modes are evenly spread across UPI, Credit Card, Debit Card, Wallet and COD, so there is no strong payment-mode dependency.
 7. ⭐ The average website rating is **4.10**, indicating healthy customer satisfaction at product level.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18,20&height=3" width="100%"/>
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=FF3F6C&center=true&vCenter=true&width=700&height=35&lines=%E2%9C%A6%20Myntra%20Sales%20%26%20Product%20Analytics%20%E2%9C%A6;Data%20%E2%86%92%20Insights%20%E2%86%92%20Action" alt="section footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=70&section=footer" width="100%"/>
+</div>
 
 ## 💡 Recommendations
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF905A&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%92%A1%20Recommendations;Turning%20insights%20into%20action" alt="Recommendations"/></p>
@@ -456,7 +489,10 @@ A deep dive into products, order health and inventory.
 | 📏 **Inventory Planning** | Align stock with size demand and keep a healthy buffer for sizes M and L |
 | 📊 **Revenue Definition** | Create a separate **"Delivered Revenue"** KPI so leadership can see realised revenue vs booked revenue |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18,20&height=3" width="100%"/>
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=FF905A&center=true&vCenter=true&width=700&height=35&lines=%E2%9C%A6%20Myntra%20Sales%20%26%20Product%20Analytics%20%E2%9C%A6;Data%20%E2%86%92%20Insights%20%E2%86%92%20Action" alt="section footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=70&section=footer" width="100%"/>
+</div>
 
 ## 🧰 Tech Stack
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF3F6C&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%A7%B0%20Tech%20Stack;Tools%20%26%20skills%20used" alt="Tech Stack"/></p>
@@ -478,7 +514,10 @@ A deep dive into products, order health and inventory.
 ### 🏅 Skills Demonstrated
 `Data Cleaning` · `Data Modeling` · `DAX` · `Power Query` · `KPI Design` · `Dashboard Storytelling` · `Interactive Reports` · `Business Analysis`
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18,20&height=3" width="100%"/>
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=FF3F6C&center=true&vCenter=true&width=700&height=35&lines=%E2%9C%A6%20Myntra%20Sales%20%26%20Product%20Analytics%20%E2%9C%A6;Data%20%E2%86%92%20Insights%20%E2%86%92%20Action" alt="section footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=70&section=footer" width="100%"/>
+</div>
 
 ## ⚠️ Data Quality Notes
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF905A&center=true&vCenter=true&width=820&height=55&lines=%E2%9A%A0%EF%B8%8F%20Data%20Quality%20Notes;Transparency%20about%20the%20data" alt="Data Quality Notes"/></p>
@@ -490,7 +529,10 @@ Good analysts document the limitations of their work. These are the points to be
 - 📅 **Mixed date formats**: order dates arrive in three formats and are handled via the `ORDER DATE CORRECTED` column. Use that column for date analysis.
 - 🧪 **Dataset type**: this is a practice / simulated dataset for learning and portfolio purposes and not official Myntra data.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18,20&height=3" width="100%"/>
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=FF905A&center=true&vCenter=true&width=700&height=35&lines=%E2%9C%A6%20Myntra%20Sales%20%26%20Product%20Analytics%20%E2%9C%A6;Data%20%E2%86%92%20Insights%20%E2%86%92%20Action" alt="section footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=70&section=footer" width="100%"/>
+</div>
 
 ## 🚀 How to Run
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF3F6C&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%9A%80%20How%20to%20Run;Open%20the%20dashboard%20in%204%20steps" alt="How to Run"/></p>
@@ -505,7 +547,10 @@ Good analysts document the limitations of their work. These are the points to be
 
 > 💡 The original CSV paths are `C:\Users\hp\Downloads\...`, so updating them is the only change needed on a new machine.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18,20&height=3" width="100%"/>
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=FF3F6C&center=true&vCenter=true&width=700&height=35&lines=%E2%9C%A6%20Myntra%20Sales%20%26%20Product%20Analytics%20%E2%9C%A6;Data%20%E2%86%92%20Insights%20%E2%86%92%20Action" alt="section footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=70&section=footer" width="100%"/>
+</div>
 
 ## 📁 Repository Structure
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF905A&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%93%81%20Repository%20Structure;Suggested%20layout" alt="Repository Structure"/></p>
@@ -527,7 +572,10 @@ Good analysts document the limitations of their work. These are the points to be
    ┗ 🖼️ product_analysis.png
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18,20&height=3" width="100%"/>
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=FF905A&center=true&vCenter=true&width=700&height=35&lines=%E2%9C%A6%20Myntra%20Sales%20%26%20Product%20Analytics%20%E2%9C%A6;Data%20%E2%86%92%20Insights%20%E2%86%92%20Action" alt="section footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=70&section=footer" width="100%"/>
+</div>
 
 ## 🔮 Future Scope
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF3F6C&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%94%AE%20Future%20Scope;What%20can%20be%20added%20next" alt="Future Scope"/></p>
@@ -541,7 +589,10 @@ Good analysts document the limitations of their work. These are the points to be
 - [ ] Publish to **Power BI Service** with scheduled refresh
 - [ ] Add **Row-Level Security** for city-wise managers
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18,20&height=3" width="100%"/>
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=FF3F6C&center=true&vCenter=true&width=700&height=35&lines=%E2%9C%A6%20Myntra%20Sales%20%26%20Product%20Analytics%20%E2%9C%A6;Data%20%E2%86%92%20Insights%20%E2%86%92%20Action" alt="section footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=70&section=footer" width="100%"/>
+</div>
 
 ## 🙋 About the Author
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF905A&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%99%8B%20About%20the%20Author;Let%27s%20connect%21" alt="About the Author"/></p>
@@ -566,6 +617,10 @@ Good analysts document the limitations of their work. These are the points to be
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3500&pause=1500&color=FF3F6C&center=true&vCenter=true&width=700&height=45&lines=Thanks%20for%20visiting%20my%20project%21;Data%20tells%20stories.%20I%20make%20them%20visible.;Let%27s%20connect%20and%20talk%20analytics%21" alt="Thanks" />
 
+</div>
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=FF3F6C&center=true&vCenter=true&width=700&height=35&lines=Made%20with%20%E2%9D%A4%EF%B8%8F%20using%20Power%20BI;Thanks%20for%20reading%21%20%E2%AD%90%20Star%20the%20repo" alt="footer"/>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=150&section=footer" width="100%"/>
