@@ -1,4 +1,3 @@
-<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/3544af40-953b-4f2c-97d2-a7ee774f7086" /><div align="center">
 
 <h1>🛍️ MYNTRA SALES &amp; PRODUCT ANALYSIS</h1>
 <h3>Interactive Power BI Report</h3>
