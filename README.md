@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=250&section=header&text=MYNTRA%20SALES%20%26%20PRODUCT%20ANALYSIS&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Interactive%20Power%20BI%20Report&descSize=22&descAlignY=60" alt="Myntra Sales and Product Analysis"/>
+<h1>🛍️ MYNTRA SALES &amp; PRODUCT ANALYSIS</h1>
+<h3>Interactive Power BI Report</h3>
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-5A01CE?style=for-the-badge)
@@ -11,8 +12,6 @@
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=E6007E&center=true&vCenter=true&width=700&height=40&lines=Explore%20your%20Sales%20%26%20Product%20Insights;Shop%20%E2%80%A2%20Discover%20%E2%80%A2%20Grow;Data%20as%20of%2009-Dec-2026" alt="Tagline"/>
-
-<img src="assets/home_page.png" alt="Myntra Analytics Dashboard Home Page" width="90%"/>
 
 <br/>
 
@@ -707,17 +706,63 @@ You can also open an **Issue** if you find a mistake or have an idea.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Author&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Author"/>
 </div>
 
-<p align="center"><b>YOUR NAME</b></p>
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-</p>
+<h2>👩‍💻 Bhavika Thadani</h2>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=1000&color=E6007E&center=true&vCenter=true&width=600&height=40&lines=Let%27s+connect+and+talk+data+%F0%9F%93%8A;If+you+like+this+project%2C+give+it+a+star+%E2%AD%90;Thanks+for+visiting+%F0%9F%99%8F" alt="Live line"/>
-</p>
+<p><i>Data Analytics Enthusiast &nbsp;•&nbsp; Power BI Developer</i></p>
+
+<p>💬 <i>"Turning raw data into stories that help people make better decisions."</i></p>
+
+</div>
+
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><h3>🛒<br/>ORDERS</h3><h2>180K</h2></td>
+    <td align="center" width="25%"><h3>💰<br/>REVENUE</h3><h2>₹118.90 Cr</h2></td>
+    <td align="center" width="25%"><h3>📄<br/>PAGES</h3><h2>3</h2></td>
+    <td align="center" width="25%"><h3>🧮<br/>DAX MEASURES</h3><h2>7</h2></td>
+  </tr>
+</table>
+
+<div align="center">
+
+| 🎯 About this project | Details |
+| :-- | :-- |
+| **Project** | Myntra Sales and Product Analysis |
+| **Built with** | Power BI, DAX, Power Query |
+| **Focus** | Dashboard design, data modelling and storytelling |
+| **Data as of** | 09-Dec-2026 |
+
+<br/>
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-5A01CE?style=flat-square)
+![Power Query](https://img.shields.io/badge/Power%20Query-E6007E?style=flat-square)
+![Data Modeling](https://img.shields.io/badge/Data%20Modeling-FE8D01?style=flat-square)
+![Storytelling](https://img.shields.io/badge/Data%20Storytelling-5A01CE?style=flat-square)
+
+<br/>
+
+### 🤝 Let's Connect
+
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+&nbsp;
+<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+&nbsp;
+<a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-E6007E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+<br/>
+
+### ⭐ Support this project
+
+If this project helped you, please **⭐ star** the repo, **🍴 fork** it, or **📢 share** it with someone who is learning Power BI.
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=1000&color=E6007E&center=true&vCenter=true&width=650&height=40&lines=Let%27s+connect+and+talk+data+%F0%9F%93%8A;If+you+like+this+project%2C+give+it+a+star+%E2%AD%90;Made+with+%E2%9D%A4%EF%B8%8F+by+Bhavika+Thadani;Thanks+for+visiting+%F0%9F%99%8F" alt="Live line"/>
+
+</div>
 
 <p align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FE8D01,50:E6007E,100:5A01CE&height=120&section=footer" alt="footer" width="100%"/>
