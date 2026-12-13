@@ -29,6 +29,7 @@
 </div>
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF3F6C&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%93%91%20Table%20of%20Contents;Jump%20to%20any%20section" alt="Table of Contents"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=45&section=footer" width="60%" alt="heading footer"/></p>
 
 <div align="center">
 
@@ -54,6 +55,7 @@
 
 ## 📌 Project Overview
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF3F6C&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%93%8C%20Project%20Overview;What%20is%20this%20project%20about%3F" alt="Project Overview"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=45&section=footer" width="60%" alt="heading footer"/></p>
 
 **Myntra Sales & Product Analytics** is an end-to-end **Power BI** project that analyses the sales performance and product portfolio of a Myntra-style fashion e-commerce business.
 
@@ -77,6 +79,7 @@ The dashboard turns raw CSV files into a clean, interactive story that answers q
 
 ## 🎯 Business Problem & Objectives
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF905A&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%8E%AF%20Business%20Problem%20%26%20Objectives;Why%20this%20analysis%20matters" alt="Business Problem & Objectives"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=45&section=footer" width="60%" alt="heading footer"/></p>
 
 ### 🧩 Business Problem
 Fashion e-commerce teams deal with huge order volumes, high return and cancellation rates, and many SKUs across brands and sizes. Without a single consolidated view, it is hard to know **what is selling, where it is selling, and what stock to push or replenish.**
@@ -100,6 +103,7 @@ Fashion e-commerce teams deal with huge order volumes, high return and cancellat
 
 ## 🗂️ Dataset Description
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF3F6C&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%97%82%EF%B8%8F%20Dataset%20Description;7%20source%20CSV%20files%2C%2013%20tables%20in%20the%20model" alt="Dataset Description"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=45&section=footer" width="60%" alt="heading footer"/></p>
 
 The data is loaded from **CSV files** using Power Query. The model contains the following business tables (plus auto-generated date tables used by Power BI for date hierarchy).
 
@@ -136,6 +140,7 @@ The data is loaded from **CSV files** using Power Query. The model contains the 
 
 ## 🧬 Data Model
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF905A&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%A7%AC%20Data%20Model;How%20the%20tables%20are%20connected" alt="Data Model"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=45&section=footer" width="60%" alt="heading footer"/></p>
 
 The model is connected through **SKU** as the common key.
 
@@ -192,6 +197,7 @@ erDiagram
 
 ## 🧹 Data Cleaning (Power Query)
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF3F6C&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%A7%B9%20Data%20Cleaning%20%28Power%20Query%29;From%20messy%20CSV%20to%20analysis-ready%20tables" alt="Data Cleaning (Power Query)"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=45&section=footer" width="60%" alt="heading footer"/></p>
 
 All transformations were done in **Power Query (M language)** before loading to the model.
 
@@ -250,6 +256,7 @@ in
 
 ## 🧮 DAX Measures
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF905A&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%A7%AE%20DAX%20Measures;The%20calculations%20behind%20the%20KPIs" alt="DAX Measures"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=45&section=footer" width="60%" alt="heading footer"/></p>
 
 | Measure | Table | Purpose |
 |:--|:--|:--|
@@ -330,6 +337,7 @@ RETURN
 
 ## 🖥️ Dashboard Walkthrough
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF3F6C&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%96%A5%EF%B8%8F%20Dashboard%20Walkthrough;3%20pages%2C%20one%20complete%20story" alt="Dashboard Walkthrough"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=45&section=footer" width="60%" alt="heading footer"/></p>
 
 The report has **3 pages** designed in a dark **neon theme** (1920 × 1080, Fit-to-Page) with custom background images, icon buttons and page navigation.
 
@@ -395,6 +403,7 @@ A deep dive into products, order health and inventory.
 
 ## 🎛️ Interactivity & Features
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF905A&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%8E%9B%EF%B8%8F%20Interactivity%20%26%20Features;Built%20to%20be%20explored%2C%20not%20just%20viewed" alt="Interactivity & Features"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=45&section=footer" width="60%" alt="heading footer"/></p>
 
 - 🔘 **Slicers**: filter the page by Category, City Tier and Brand
 - 🔗 **Cross-filtering**: click any bar or donut slice to filter the other visuals
@@ -412,6 +421,7 @@ A deep dive into products, order health and inventory.
 
 ## 📈 Key Insights
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF3F6C&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%93%88%20Key%20Insights;What%20the%20data%20is%20telling%20us" alt="Key Insights"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=45&section=footer" width="60%" alt="heading footer"/></p>
 
 > All numbers below are calculated from the data in this report (orders master table, Jan 2023 – May 2025).
 
@@ -479,6 +489,7 @@ A deep dive into products, order health and inventory.
 
 ## 💡 Recommendations
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF905A&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%92%A1%20Recommendations;Turning%20insights%20into%20action" alt="Recommendations"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=45&section=footer" width="60%" alt="heading footer"/></p>
 
 | Area | Recommendation |
 |:--|:--|
@@ -496,6 +507,7 @@ A deep dive into products, order health and inventory.
 
 ## 🧰 Tech Stack
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF3F6C&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%A7%B0%20Tech%20Stack;Tools%20%26%20skills%20used" alt="Tech Stack"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=45&section=footer" width="60%" alt="heading footer"/></p>
 
 <div align="center">
 
@@ -521,6 +533,7 @@ A deep dive into products, order health and inventory.
 
 ## ⚠️ Data Quality Notes
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF905A&center=true&vCenter=true&width=820&height=55&lines=%E2%9A%A0%EF%B8%8F%20Data%20Quality%20Notes;Transparency%20about%20the%20data" alt="Data Quality Notes"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=45&section=footer" width="60%" alt="heading footer"/></p>
 
 Good analysts document the limitations of their work. These are the points to be aware of:
 
@@ -536,6 +549,7 @@ Good analysts document the limitations of their work. These are the points to be
 
 ## 🚀 How to Run
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF3F6C&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%9A%80%20How%20to%20Run;Open%20the%20dashboard%20in%204%20steps" alt="How to Run"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=45&section=footer" width="60%" alt="heading footer"/></p>
 
 1. **Clone** or download this repository
    ```bash
@@ -554,6 +568,7 @@ Good analysts document the limitations of their work. These are the points to be
 
 ## 📁 Repository Structure
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF905A&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%93%81%20Repository%20Structure;Suggested%20layout" alt="Repository Structure"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=45&section=footer" width="60%" alt="heading footer"/></p>
 
 ```text
 📦 Myntra-Sales-Product-Analysis
@@ -579,6 +594,7 @@ Good analysts document the limitations of their work. These are the points to be
 
 ## 🔮 Future Scope
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF3F6C&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%94%AE%20Future%20Scope;What%20can%20be%20added%20next" alt="Future Scope"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=45&section=footer" width="60%" alt="heading footer"/></p>
 
 - [ ] Add a **Delivered Revenue** and **Return Rate %** KPI
 - [ ] Build a **Customer / Cohort** page (repeat purchase, retention)
@@ -596,6 +612,7 @@ Good analysts document the limitations of their work. These are the points to be
 
 ## 🙋 About the Author
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1200&color=FF905A&center=true&vCenter=true&width=820&height=55&lines=%F0%9F%99%8B%20About%20the%20Author;Let%27s%20connect%21" alt="About the Author"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=45&section=footer" width="60%" alt="heading footer"/></p>
 
 <div align="center">
 
