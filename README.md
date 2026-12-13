@@ -257,7 +257,7 @@ KPI cards, Brand, Category and City Tier slicers, two area charts, one donut and
 
 Category donut, inventory by size, revenue charts, order status donut and a product table.
 
-<img width="594" height="333" alt="image" src="https://github.com/user-attachments/assets/e42b3167-550b-4658-9f11-3f03b9d97ad8" />
+<img width="592" height="332" alt="image" src="https://github.com/user-attachments/assets/e3efb545-7670-4877-a142-950956b9dc78" />
 
 ---
 
