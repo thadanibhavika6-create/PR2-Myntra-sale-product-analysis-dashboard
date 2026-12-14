@@ -27,24 +27,23 @@
 8. 🖼️ [Visual by Visual Explanation](#visual-by-visual-explanation)
 9. 📄 [Dashboard Pages](#dashboard-pages)
 10. 🚶 [Page by Page Walkthrough](#page-by-page-walkthrough)
-11. 📸 [Screenshots](#screenshots)
-12. 🗂️ [Dataset](#dataset)
-13. 📚 [Data Dictionary](#data-dictionary)
-14. 🧹 [Data Cleaning Checklist](#data-cleaning-checklist)
-15. 🔄 [Project Workflow](#project-workflow)
-16. 🧮 [DAX Measures](#dax-measures)
-17. 🪜 [Step by Step Build Guide](#step-by-step-build-guide)
-18. 🖱️ [Interactivity](#interactivity)
-19. 🎨 [Design and Theme](#design-and-theme)
-20. 🚀 [How to Open This Project](#how-to-open-this-project)
-21. 🛠️ [Tools and Skills](#tools-and-skills)
-22. 🎓 [What I Learned](#what-i-learned)
-23. 🔮 [Future Improvements](#future-improvements)
-24. ⚠️ [Limitations](#limitations)
-25. 🙋 [FAQ](#faq)
-26. 🤝 [Contributing and Feedback](#contributing-and-feedback)
-27. 🙏 [Acknowledgements](#acknowledgements)
-28. 👩‍💻 [Author](#author)
+11. 🗂️ [Dataset](#dataset)
+12. 📚 [Data Dictionary](#data-dictionary)
+13. 🧹 [Data Cleaning Checklist](#data-cleaning-checklist)
+14. 🔄 [Project Workflow](#project-workflow)
+15. 🧮 [DAX Measures](#dax-measures)
+16. 🪜 [Step by Step Build Guide](#step-by-step-build-guide)
+17. 🖱️ [Interactivity](#interactivity)
+18. 🎨 [Design and Theme](#design-and-theme)
+19. 🚀 [How to Open This Project](#how-to-open-this-project)
+20. 🛠️ [Tools and Skills](#tools-and-skills)
+21. 🎓 [What I Learned](#what-i-learned)
+22. 🔮 [Future Improvements](#future-improvements)
+23. ⚠️ [Limitations](#limitations)
+24. 🙋 [FAQ](#faq)
+25. 🤝 [Contributing and Feedback](#contributing-and-feedback)
+26. 🙏 [Acknowledgements](#acknowledgements)
+27. 👩‍💻 [Author](#author)
 
 ---
 
@@ -293,19 +292,6 @@ The main sales page. It has the 2 KPI cards, the Brand, Category and City Tier s
 A deeper look at products and orders: Total Products by Category, Inventory by Size, Revenue by City Tier, Net Revenue by Brand, Orders by Order Status and a product table (Product Name, Brand, Category, Total Orders, Total Revenue). Use it when you want to check one specific product or brand.
 
 </details>
-
----
-
-<a id="screenshots"></a>
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A01CE,50:E6007E,100:FE8D01&height=110&section=header&text=Screenshots&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Screenshots"/>
-</p>
-
-> 📸 Save your dashboard screenshots in the `assets` folder with these names.
-
-| Home Page | Sales Overview | Product Analysis |
-| :---: | :---: | :---: |
-| <img src="assets/home_page.png" alt="Home" width="260"/> | <img src="assets/sales_overview.png" alt="Sales" width="260"/> | <img src="assets/product_analysis.png" alt="Product" width="260"/> |
 
 ---
 
